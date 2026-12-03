@@ -1,0 +1,39 @@
+W|how|are
+W|are|you
+W|what|is
+W|is|your
+W|your|name
+W|you|going
+W|going|to
+W|to|respond
+W|respond|differently
+W|are|youok
+S|how|-3
+S|are|-706
+S|you|4
+S|what|-1
+S|is|1
+S|your|1
+S|name|1
+S|going|1
+S|to|1
+S|respond|1
+S|differently|1
+S|youok|708
+E|how|3
+E|are|712
+E|you|-2
+E|what|1
+E|is|1
+E|your|1
+E|name|-1
+E|going|1
+E|to|1
+E|respond|1
+E|differently|-1
+E|youok|-708
+Q|how are you|how are you|-7.056
+Q|what is your name|what is your name|-3.2
+Q|are you going to respond differently|respond differently|-3.2
+Q|are youok|are you going to respond differently|-12.0
+Q|are youok|are youok|-24.0

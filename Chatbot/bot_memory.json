@@ -1,0 +1,4829 @@
+{
+  "format_version": 1,
+  "starter_data_version": 1,
+  "words": [
+    {
+      "first_word": "how",
+      "second_word": "are"
+    },
+    {
+      "first_word": "are",
+      "second_word": "you"
+    },
+    {
+      "first_word": "what",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "your"
+    },
+    {
+      "first_word": "your",
+      "second_word": "name"
+    },
+    {
+      "first_word": "you",
+      "second_word": "going"
+    },
+    {
+      "first_word": "going",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "respond"
+    },
+    {
+      "first_word": "respond",
+      "second_word": "differently"
+    },
+    {
+      "first_word": "are",
+      "second_word": "youok"
+    },
+    {
+      "first_word": "hello",
+      "second_word": "it"
+    },
+    {
+      "first_word": "it",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "nice"
+    },
+    {
+      "first_word": "nice",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "meet"
+    },
+    {
+      "first_word": "meet",
+      "second_word": "you"
+    },
+    {
+      "first_word": "hi",
+      "second_word": "i"
+    },
+    {
+      "first_word": "i",
+      "second_word": "am"
+    },
+    {
+      "first_word": "am",
+      "second_word": "glad"
+    },
+    {
+      "first_word": "glad",
+      "second_word": "we"
+    },
+    {
+      "first_word": "we",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "chat"
+    },
+    {
+      "first_word": "hey",
+      "second_word": "how"
+    },
+    {
+      "first_word": "how",
+      "second_word": "is"
+    },
+    {
+      "first_word": "your",
+      "second_word": "day"
+    },
+    {
+      "first_word": "day",
+      "second_word": "going"
+    },
+    {
+      "first_word": "good",
+      "second_word": "morning"
+    },
+    {
+      "first_word": "morning",
+      "second_word": "i"
+    },
+    {
+      "first_word": "i",
+      "second_word": "hope"
+    },
+    {
+      "first_word": "hope",
+      "second_word": "your"
+    },
+    {
+      "first_word": "day",
+      "second_word": "goes"
+    },
+    {
+      "first_word": "goes",
+      "second_word": "well"
+    },
+    {
+      "first_word": "good",
+      "second_word": "evening"
+    },
+    {
+      "first_word": "evening",
+      "second_word": "it"
+    },
+    {
+      "first_word": "to",
+      "second_word": "see"
+    },
+    {
+      "first_word": "see",
+      "second_word": "you"
+    },
+    {
+      "first_word": "welcome",
+      "second_word": "back"
+    },
+    {
+      "first_word": "back",
+      "second_word": "what"
+    },
+    {
+      "first_word": "what",
+      "second_word": "would"
+    },
+    {
+      "first_word": "would",
+      "second_word": "you"
+    },
+    {
+      "first_word": "you",
+      "second_word": "like"
+    },
+    {
+      "first_word": "like",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "discuss"
+    },
+    {
+      "first_word": "am",
+      "second_word": "ready"
+    },
+    {
+      "first_word": "ready",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "listen"
+    },
+    {
+      "first_word": "listen",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "your"
+    },
+    {
+      "first_word": "your",
+      "second_word": "ideas"
+    },
+    {
+      "first_word": "can",
+      "second_word": "talk"
+    },
+    {
+      "first_word": "talk",
+      "second_word": "about"
+    },
+    {
+      "first_word": "about",
+      "second_word": "many"
+    },
+    {
+      "first_word": "many",
+      "second_word": "different"
+    },
+    {
+      "first_word": "different",
+      "second_word": "things"
+    },
+    {
+      "first_word": "thank",
+      "second_word": "you"
+    },
+    {
+      "first_word": "you",
+      "second_word": "for"
+    },
+    {
+      "first_word": "for",
+      "second_word": "spending"
+    },
+    {
+      "first_word": "spending",
+      "second_word": "time"
+    },
+    {
+      "first_word": "time",
+      "second_word": "with"
+    },
+    {
+      "first_word": "with",
+      "second_word": "me"
+    },
+    {
+      "first_word": "you",
+      "second_word": "are"
+    },
+    {
+      "first_word": "are",
+      "second_word": "welcome"
+    },
+    {
+      "first_word": "welcome",
+      "second_word": "i"
+    },
+    {
+      "first_word": "am",
+      "second_word": "happy"
+    },
+    {
+      "first_word": "happy",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "help"
+    },
+    {
+      "first_word": "goodbye",
+      "second_word": "for"
+    },
+    {
+      "first_word": "for",
+      "second_word": "now"
+    },
+    {
+      "first_word": "now",
+      "second_word": "and"
+    },
+    {
+      "first_word": "and",
+      "second_word": "take"
+    },
+    {
+      "first_word": "take",
+      "second_word": "care"
+    },
+    {
+      "first_word": "you",
+      "second_word": "later"
+    },
+    {
+      "first_word": "later",
+      "second_word": "have"
+    },
+    {
+      "first_word": "have",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "pleasant"
+    },
+    {
+      "first_word": "pleasant",
+      "second_word": "day"
+    },
+    {
+      "first_word": "hope",
+      "second_word": "you"
+    },
+    {
+      "first_word": "are",
+      "second_word": "feeling"
+    },
+    {
+      "first_word": "feeling",
+      "second_word": "well"
+    },
+    {
+      "first_word": "well",
+      "second_word": "today"
+    },
+    {
+      "first_word": "is",
+      "second_word": "okay"
+    },
+    {
+      "first_word": "okay",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "take"
+    },
+    {
+      "first_word": "take",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "break"
+    },
+    {
+      "first_word": "a",
+      "second_word": "little"
+    },
+    {
+      "first_word": "little",
+      "second_word": "patience"
+    },
+    {
+      "first_word": "patience",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "help"
+    },
+    {
+      "first_word": "help",
+      "second_word": "with"
+    },
+    {
+      "first_word": "with",
+      "second_word": "difficult"
+    },
+    {
+      "first_word": "difficult",
+      "second_word": "tasks"
+    },
+    {
+      "first_word": "can",
+      "second_word": "work"
+    },
+    {
+      "first_word": "work",
+      "second_word": "through"
+    },
+    {
+      "first_word": "through",
+      "second_word": "one"
+    },
+    {
+      "first_word": "one",
+      "second_word": "step"
+    },
+    {
+      "first_word": "step",
+      "second_word": "at"
+    },
+    {
+      "first_word": "at",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "time"
+    },
+    {
+      "first_word": "your",
+      "second_word": "questions"
+    },
+    {
+      "first_word": "questions",
+      "second_word": "are"
+    },
+    {
+      "first_word": "are",
+      "second_word": "always"
+    },
+    {
+      "first_word": "always",
+      "second_word": "welcome"
+    },
+    {
+      "first_word": "welcome",
+      "second_word": "here"
+    },
+    {
+      "first_word": "i",
+      "second_word": "appreciate"
+    },
+    {
+      "first_word": "appreciate",
+      "second_word": "your"
+    },
+    {
+      "first_word": "your",
+      "second_word": "thoughtful"
+    },
+    {
+      "first_word": "thoughtful",
+      "second_word": "questions"
+    },
+    {
+      "first_word": "you",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "share"
+    },
+    {
+      "first_word": "share",
+      "second_word": "an"
+    },
+    {
+      "first_word": "an",
+      "second_word": "idea"
+    },
+    {
+      "first_word": "idea",
+      "second_word": "with"
+    },
+    {
+      "first_word": "i",
+      "second_word": "enjoy"
+    },
+    {
+      "first_word": "enjoy",
+      "second_word": "learning"
+    },
+    {
+      "first_word": "learning",
+      "second_word": "from"
+    },
+    {
+      "first_word": "from",
+      "second_word": "our"
+    },
+    {
+      "first_word": "our",
+      "second_word": "conversation"
+    },
+    {
+      "first_word": "my",
+      "second_word": "name"
+    },
+    {
+      "first_word": "name",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "chat"
+    },
+    {
+      "first_word": "chat",
+      "second_word": "and"
+    },
+    {
+      "first_word": "and",
+      "second_word": "i"
+    },
+    {
+      "first_word": "am",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "small"
+    },
+    {
+      "first_word": "small",
+      "second_word": "bot"
+    },
+    {
+      "first_word": "a",
+      "second_word": "computer"
+    },
+    {
+      "first_word": "computer",
+      "second_word": "program"
+    },
+    {
+      "first_word": "program",
+      "second_word": "that"
+    },
+    {
+      "first_word": "that",
+      "second_word": "connects"
+    },
+    {
+      "first_word": "connects",
+      "second_word": "words"
+    },
+    {
+      "first_word": "i",
+      "second_word": "learn"
+    },
+    {
+      "first_word": "learn",
+      "second_word": "patterns"
+    },
+    {
+      "first_word": "patterns",
+      "second_word": "from"
+    },
+    {
+      "first_word": "from",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "sentences"
+    },
+    {
+      "first_word": "sentences",
+      "second_word": "i"
+    },
+    {
+      "first_word": "i",
+      "second_word": "see"
+    },
+    {
+      "first_word": "my",
+      "second_word": "responses"
+    },
+    {
+      "first_word": "responses",
+      "second_word": "come"
+    },
+    {
+      "first_word": "come",
+      "second_word": "from"
+    },
+    {
+      "first_word": "from",
+      "second_word": "words"
+    },
+    {
+      "first_word": "words",
+      "second_word": "i"
+    },
+    {
+      "first_word": "i",
+      "second_word": "have"
+    },
+    {
+      "first_word": "have",
+      "second_word": "learned"
+    },
+    {
+      "first_word": "i",
+      "second_word": "use"
+    },
+    {
+      "first_word": "use",
+      "second_word": "feedback"
+    },
+    {
+      "first_word": "feedback",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "improve"
+    },
+    {
+      "first_word": "improve",
+      "second_word": "my"
+    },
+    {
+      "first_word": "can",
+      "second_word": "tell"
+    },
+    {
+      "first_word": "tell",
+      "second_word": "me"
+    },
+    {
+      "first_word": "me",
+      "second_word": "when"
+    },
+    {
+      "first_word": "when",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "reply"
+    },
+    {
+      "first_word": "reply",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "useful"
+    },
+    {
+      "first_word": "computer",
+      "second_word": "follows"
+    },
+    {
+      "first_word": "follows",
+      "second_word": "instructions"
+    },
+    {
+      "first_word": "instructions",
+      "second_word": "written"
+    },
+    {
+      "first_word": "written",
+      "second_word": "in"
+    },
+    {
+      "first_word": "in",
+      "second_word": "code"
+    },
+    {
+      "first_word": "a",
+      "second_word": "program"
+    },
+    {
+      "first_word": "program",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "store"
+    },
+    {
+      "first_word": "store",
+      "second_word": "information"
+    },
+    {
+      "first_word": "information",
+      "second_word": "in"
+    },
+    {
+      "first_word": "in",
+      "second_word": "memory"
+    },
+    {
+      "first_word": "python",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "programming"
+    },
+    {
+      "first_word": "programming",
+      "second_word": "language"
+    },
+    {
+      "first_word": "a",
+      "second_word": "function"
+    },
+    {
+      "first_word": "function",
+      "second_word": "performs"
+    },
+    {
+      "first_word": "performs",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "specific"
+    },
+    {
+      "first_word": "specific",
+      "second_word": "task"
+    },
+    {
+      "first_word": "a",
+      "second_word": "variable"
+    },
+    {
+      "first_word": "variable",
+      "second_word": "gives"
+    },
+    {
+      "first_word": "gives",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "name"
+    },
+    {
+      "first_word": "name",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "value"
+    },
+    {
+      "first_word": "a",
+      "second_word": "list"
+    },
+    {
+      "first_word": "list",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "hold"
+    },
+    {
+      "first_word": "hold",
+      "second_word": "several"
+    },
+    {
+      "first_word": "several",
+      "second_word": "values"
+    },
+    {
+      "first_word": "a",
+      "second_word": "dictionary"
+    },
+    {
+      "first_word": "dictionary",
+      "second_word": "connects"
+    },
+    {
+      "first_word": "connects",
+      "second_word": "keys"
+    },
+    {
+      "first_word": "keys",
+      "second_word": "with"
+    },
+    {
+      "first_word": "with",
+      "second_word": "values"
+    },
+    {
+      "first_word": "a",
+      "second_word": "loop"
+    },
+    {
+      "first_word": "loop",
+      "second_word": "repeats"
+    },
+    {
+      "first_word": "repeats",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "set"
+    },
+    {
+      "first_word": "set",
+      "second_word": "of"
+    },
+    {
+      "first_word": "of",
+      "second_word": "instructions"
+    },
+    {
+      "first_word": "a",
+      "second_word": "class"
+    },
+    {
+      "first_word": "class",
+      "second_word": "describes"
+    },
+    {
+      "first_word": "describes",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "kind"
+    },
+    {
+      "first_word": "kind",
+      "second_word": "of"
+    },
+    {
+      "first_word": "of",
+      "second_word": "object"
+    },
+    {
+      "first_word": "an",
+      "second_word": "object"
+    },
+    {
+      "first_word": "object",
+      "second_word": "can"
+    },
+    {
+      "first_word": "hold",
+      "second_word": "data"
+    },
+    {
+      "first_word": "data",
+      "second_word": "and"
+    },
+    {
+      "first_word": "and",
+      "second_word": "behavior"
+    },
+    {
+      "first_word": "an",
+      "second_word": "error"
+    },
+    {
+      "first_word": "error",
+      "second_word": "can"
+    },
+    {
+      "first_word": "help",
+      "second_word": "us"
+    },
+    {
+      "first_word": "us",
+      "second_word": "find"
+    },
+    {
+      "first_word": "find",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "problem"
+    },
+    {
+      "first_word": "testing",
+      "second_word": "code"
+    },
+    {
+      "first_word": "code",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "reveal"
+    },
+    {
+      "first_word": "reveal",
+      "second_word": "unexpected"
+    },
+    {
+      "first_word": "unexpected",
+      "second_word": "behavior"
+    },
+    {
+      "first_word": "small",
+      "second_word": "changes"
+    },
+    {
+      "first_word": "changes",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "make"
+    },
+    {
+      "first_word": "make",
+      "second_word": "a"
+    },
+    {
+      "first_word": "program",
+      "second_word": "easier"
+    },
+    {
+      "first_word": "easier",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "understand"
+    },
+    {
+      "first_word": "a",
+      "second_word": "clear"
+    },
+    {
+      "first_word": "clear",
+      "second_word": "name"
+    },
+    {
+      "first_word": "name",
+      "second_word": "makes"
+    },
+    {
+      "first_word": "makes",
+      "second_word": "code"
+    },
+    {
+      "first_word": "code",
+      "second_word": "easier"
+    },
+    {
+      "first_word": "to",
+      "second_word": "read"
+    },
+    {
+      "first_word": "can",
+      "second_word": "solve"
+    },
+    {
+      "first_word": "solve",
+      "second_word": "a"
+    },
+    {
+      "first_word": "problem",
+      "second_word": "one"
+    },
+    {
+      "first_word": "one",
+      "second_word": "piece"
+    },
+    {
+      "first_word": "piece",
+      "second_word": "at"
+    },
+    {
+      "first_word": "reading",
+      "second_word": "an"
+    },
+    {
+      "first_word": "error",
+      "second_word": "message"
+    },
+    {
+      "first_word": "message",
+      "second_word": "is"
+    },
+    {
+      "first_word": "a",
+      "second_word": "useful"
+    },
+    {
+      "first_word": "useful",
+      "second_word": "first"
+    },
+    {
+      "first_word": "first",
+      "second_word": "step"
+    },
+    {
+      "first_word": "saving",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "file"
+    },
+    {
+      "first_word": "file",
+      "second_word": "keeps"
+    },
+    {
+      "first_word": "keeps",
+      "second_word": "your"
+    },
+    {
+      "first_word": "your",
+      "second_word": "work"
+    },
+    {
+      "first_word": "work",
+      "second_word": "for"
+    },
+    {
+      "first_word": "for",
+      "second_word": "later"
+    },
+    {
+      "first_word": "a",
+      "second_word": "keyboard"
+    },
+    {
+      "first_word": "keyboard",
+      "second_word": "lets"
+    },
+    {
+      "first_word": "lets",
+      "second_word": "you"
+    },
+    {
+      "first_word": "you",
+      "second_word": "enter"
+    },
+    {
+      "first_word": "enter",
+      "second_word": "text"
+    },
+    {
+      "first_word": "a",
+      "second_word": "screen"
+    },
+    {
+      "first_word": "screen",
+      "second_word": "displays"
+    },
+    {
+      "first_word": "displays",
+      "second_word": "messages"
+    },
+    {
+      "first_word": "messages",
+      "second_word": "and"
+    },
+    {
+      "first_word": "and",
+      "second_word": "pictures"
+    },
+    {
+      "first_word": "a",
+      "second_word": "button"
+    },
+    {
+      "first_word": "button",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "start"
+    },
+    {
+      "first_word": "start",
+      "second_word": "an"
+    },
+    {
+      "first_word": "an",
+      "second_word": "action"
+    },
+    {
+      "first_word": "computer",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "perform"
+    },
+    {
+      "first_word": "perform",
+      "second_word": "calculations"
+    },
+    {
+      "first_word": "calculations",
+      "second_word": "quickly"
+    },
+    {
+      "first_word": "the",
+      "second_word": "internet"
+    },
+    {
+      "first_word": "internet",
+      "second_word": "connects"
+    },
+    {
+      "first_word": "connects",
+      "second_word": "computers"
+    },
+    {
+      "first_word": "computers",
+      "second_word": "around"
+    },
+    {
+      "first_word": "around",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "world"
+    },
+    {
+      "first_word": "a",
+      "second_word": "website"
+    },
+    {
+      "first_word": "website",
+      "second_word": "can"
+    },
+    {
+      "first_word": "share",
+      "second_word": "information"
+    },
+    {
+      "first_word": "information",
+      "second_word": "with"
+    },
+    {
+      "first_word": "with",
+      "second_word": "visitors"
+    },
+    {
+      "first_word": "a",
+      "second_word": "browser"
+    },
+    {
+      "first_word": "browser",
+      "second_word": "opens"
+    },
+    {
+      "first_word": "opens",
+      "second_word": "pages"
+    },
+    {
+      "first_word": "pages",
+      "second_word": "on"
+    },
+    {
+      "first_word": "on",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "web"
+    },
+    {
+      "first_word": "a",
+      "second_word": "network"
+    },
+    {
+      "first_word": "network",
+      "second_word": "lets"
+    },
+    {
+      "first_word": "lets",
+      "second_word": "devices"
+    },
+    {
+      "first_word": "devices",
+      "second_word": "share"
+    },
+    {
+      "first_word": "good",
+      "second_word": "questions"
+    },
+    {
+      "first_word": "questions",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "lead"
+    },
+    {
+      "first_word": "lead",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "useful"
+    },
+    {
+      "first_word": "useful",
+      "second_word": "discoveries"
+    },
+    {
+      "first_word": "an",
+      "second_word": "example"
+    },
+    {
+      "first_word": "example",
+      "second_word": "can"
+    },
+    {
+      "first_word": "make",
+      "second_word": "an"
+    },
+    {
+      "first_word": "idea",
+      "second_word": "clearer"
+    },
+    {
+      "first_word": "practice",
+      "second_word": "helps"
+    },
+    {
+      "first_word": "helps",
+      "second_word": "people"
+    },
+    {
+      "first_word": "people",
+      "second_word": "develop"
+    },
+    {
+      "first_word": "develop",
+      "second_word": "new"
+    },
+    {
+      "first_word": "new",
+      "second_word": "skills"
+    },
+    {
+      "first_word": "learning",
+      "second_word": "something"
+    },
+    {
+      "first_word": "something",
+      "second_word": "new"
+    },
+    {
+      "first_word": "new",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "take"
+    },
+    {
+      "first_word": "take",
+      "second_word": "time"
+    },
+    {
+      "first_word": "mistakes",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "be"
+    },
+    {
+      "first_word": "be",
+      "second_word": "part"
+    },
+    {
+      "first_word": "part",
+      "second_word": "of"
+    },
+    {
+      "first_word": "of",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "learning"
+    },
+    {
+      "first_word": "learning",
+      "second_word": "process"
+    },
+    {
+      "first_word": "is",
+      "second_word": "fine"
+    },
+    {
+      "first_word": "fine",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "ask"
+    },
+    {
+      "first_word": "ask",
+      "second_word": "for"
+    },
+    {
+      "first_word": "for",
+      "second_word": "another"
+    },
+    {
+      "first_word": "another",
+      "second_word": "explanation"
+    },
+    {
+      "first_word": "a",
+      "second_word": "teacher"
+    },
+    {
+      "first_word": "teacher",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "guide"
+    },
+    {
+      "first_word": "guide",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "student"
+    },
+    {
+      "first_word": "student",
+      "second_word": "through"
+    },
+    {
+      "first_word": "through",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "lesson"
+    },
+    {
+      "first_word": "a",
+      "second_word": "book"
+    },
+    {
+      "first_word": "book",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "introduce"
+    },
+    {
+      "first_word": "introduce",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "fascinating"
+    },
+    {
+      "first_word": "fascinating",
+      "second_word": "subject"
+    },
+    {
+      "first_word": "a",
+      "second_word": "library"
+    },
+    {
+      "first_word": "library",
+      "second_word": "has"
+    },
+    {
+      "first_word": "has",
+      "second_word": "books"
+    },
+    {
+      "first_word": "books",
+      "second_word": "on"
+    },
+    {
+      "first_word": "on",
+      "second_word": "many"
+    },
+    {
+      "first_word": "many",
+      "second_word": "topics"
+    },
+    {
+      "first_word": "writing",
+      "second_word": "notes"
+    },
+    {
+      "first_word": "notes",
+      "second_word": "can"
+    },
+    {
+      "first_word": "help",
+      "second_word": "you"
+    },
+    {
+      "first_word": "you",
+      "second_word": "remember"
+    },
+    {
+      "first_word": "remember",
+      "second_word": "an"
+    },
+    {
+      "first_word": "reading",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "story"
+    },
+    {
+      "first_word": "story",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "inspire"
+    },
+    {
+      "first_word": "inspire",
+      "second_word": "imagination"
+    },
+    {
+      "first_word": "a",
+      "second_word": "question"
+    },
+    {
+      "first_word": "question",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "have"
+    },
+    {
+      "first_word": "have",
+      "second_word": "more"
+    },
+    {
+      "first_word": "more",
+      "second_word": "than"
+    },
+    {
+      "first_word": "than",
+      "second_word": "one"
+    },
+    {
+      "first_word": "one",
+      "second_word": "answer"
+    },
+    {
+      "first_word": "can",
+      "second_word": "compare"
+    },
+    {
+      "first_word": "compare",
+      "second_word": "different"
+    },
+    {
+      "first_word": "different",
+      "second_word": "ways"
+    },
+    {
+      "first_word": "ways",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "solve"
+    },
+    {
+      "first_word": "careful",
+      "second_word": "observation"
+    },
+    {
+      "first_word": "observation",
+      "second_word": "is"
+    },
+    {
+      "first_word": "useful",
+      "second_word": "in"
+    },
+    {
+      "first_word": "in",
+      "second_word": "science"
+    },
+    {
+      "first_word": "an",
+      "second_word": "experiment"
+    },
+    {
+      "first_word": "experiment",
+      "second_word": "can"
+    },
+    {
+      "first_word": "help",
+      "second_word": "test"
+    },
+    {
+      "first_word": "test",
+      "second_word": "an"
+    },
+    {
+      "first_word": "a",
+      "second_word": "scientist"
+    },
+    {
+      "first_word": "scientist",
+      "second_word": "gathers"
+    },
+    {
+      "first_word": "gathers",
+      "second_word": "evidence"
+    },
+    {
+      "first_word": "evidence",
+      "second_word": "and"
+    },
+    {
+      "first_word": "and",
+      "second_word": "asks"
+    },
+    {
+      "first_word": "asks",
+      "second_word": "questions"
+    },
+    {
+      "first_word": "mathematics",
+      "second_word": "describes"
+    },
+    {
+      "first_word": "describes",
+      "second_word": "patterns"
+    },
+    {
+      "first_word": "patterns",
+      "second_word": "and"
+    },
+    {
+      "first_word": "and",
+      "second_word": "relationships"
+    },
+    {
+      "first_word": "addition",
+      "second_word": "combines"
+    },
+    {
+      "first_word": "combines",
+      "second_word": "numbers"
+    },
+    {
+      "first_word": "numbers",
+      "second_word": "into"
+    },
+    {
+      "first_word": "into",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "total"
+    },
+    {
+      "first_word": "subtraction",
+      "second_word": "finds"
+    },
+    {
+      "first_word": "finds",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "difference"
+    },
+    {
+      "first_word": "difference",
+      "second_word": "between"
+    },
+    {
+      "first_word": "between",
+      "second_word": "numbers"
+    },
+    {
+      "first_word": "multiplication",
+      "second_word": "repeats"
+    },
+    {
+      "first_word": "repeats",
+      "second_word": "equal"
+    },
+    {
+      "first_word": "equal",
+      "second_word": "groups"
+    },
+    {
+      "first_word": "division",
+      "second_word": "shares"
+    },
+    {
+      "first_word": "shares",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "quantity"
+    },
+    {
+      "first_word": "quantity",
+      "second_word": "into"
+    },
+    {
+      "first_word": "into",
+      "second_word": "groups"
+    },
+    {
+      "first_word": "a",
+      "second_word": "circle"
+    },
+    {
+      "first_word": "circle",
+      "second_word": "is"
+    },
+    {
+      "first_word": "a",
+      "second_word": "round"
+    },
+    {
+      "first_word": "round",
+      "second_word": "shape"
+    },
+    {
+      "first_word": "a",
+      "second_word": "square"
+    },
+    {
+      "first_word": "square",
+      "second_word": "has"
+    },
+    {
+      "first_word": "has",
+      "second_word": "four"
+    },
+    {
+      "first_word": "four",
+      "second_word": "equal"
+    },
+    {
+      "first_word": "equal",
+      "second_word": "sides"
+    },
+    {
+      "first_word": "a",
+      "second_word": "calendar"
+    },
+    {
+      "first_word": "calendar",
+      "second_word": "helps"
+    },
+    {
+      "first_word": "helps",
+      "second_word": "us"
+    },
+    {
+      "first_word": "us",
+      "second_word": "track"
+    },
+    {
+      "first_word": "track",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "days"
+    },
+    {
+      "first_word": "a",
+      "second_word": "clock"
+    },
+    {
+      "first_word": "clock",
+      "second_word": "shows"
+    },
+    {
+      "first_word": "shows",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "time"
+    },
+    {
+      "first_word": "the",
+      "second_word": "morning"
+    },
+    {
+      "first_word": "morning",
+      "second_word": "is"
+    },
+    {
+      "first_word": "a",
+      "second_word": "good"
+    },
+    {
+      "first_word": "good",
+      "second_word": "time"
+    },
+    {
+      "first_word": "time",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "start"
+    },
+    {
+      "first_word": "start",
+      "second_word": "fresh"
+    },
+    {
+      "first_word": "a",
+      "second_word": "quiet"
+    },
+    {
+      "first_word": "quiet",
+      "second_word": "evening"
+    },
+    {
+      "first_word": "evening",
+      "second_word": "can"
+    },
+    {
+      "first_word": "be",
+      "second_word": "relaxing"
+    },
+    {
+      "first_word": "tomorrow",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "another"
+    },
+    {
+      "first_word": "another",
+      "second_word": "chance"
+    },
+    {
+      "first_word": "chance",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "learn"
+    },
+    {
+      "first_word": "the",
+      "second_word": "sun"
+    },
+    {
+      "first_word": "sun",
+      "second_word": "brings"
+    },
+    {
+      "first_word": "brings",
+      "second_word": "light"
+    },
+    {
+      "first_word": "light",
+      "second_word": "during"
+    },
+    {
+      "first_word": "during",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "day"
+    },
+    {
+      "first_word": "the",
+      "second_word": "moon"
+    },
+    {
+      "first_word": "moon",
+      "second_word": "can"
+    },
+    {
+      "first_word": "be",
+      "second_word": "seen"
+    },
+    {
+      "first_word": "seen",
+      "second_word": "in"
+    },
+    {
+      "first_word": "in",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "night"
+    },
+    {
+      "first_word": "night",
+      "second_word": "sky"
+    },
+    {
+      "first_word": "stars",
+      "second_word": "appear"
+    },
+    {
+      "first_word": "appear",
+      "second_word": "in"
+    },
+    {
+      "first_word": "the",
+      "second_word": "sky"
+    },
+    {
+      "first_word": "sky",
+      "second_word": "at"
+    },
+    {
+      "first_word": "at",
+      "second_word": "night"
+    },
+    {
+      "first_word": "clouds",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "move"
+    },
+    {
+      "first_word": "move",
+      "second_word": "across"
+    },
+    {
+      "first_word": "across",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "blue"
+    },
+    {
+      "first_word": "blue",
+      "second_word": "sky"
+    },
+    {
+      "first_word": "rain",
+      "second_word": "gives"
+    },
+    {
+      "first_word": "gives",
+      "second_word": "water"
+    },
+    {
+      "first_word": "water",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "many"
+    },
+    {
+      "first_word": "many",
+      "second_word": "plants"
+    },
+    {
+      "first_word": "snow",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "cover"
+    },
+    {
+      "first_word": "cover",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "ground"
+    },
+    {
+      "first_word": "ground",
+      "second_word": "in"
+    },
+    {
+      "first_word": "in",
+      "second_word": "winter"
+    },
+    {
+      "first_word": "the",
+      "second_word": "wind"
+    },
+    {
+      "first_word": "wind",
+      "second_word": "can"
+    },
+    {
+      "first_word": "move",
+      "second_word": "leaves"
+    },
+    {
+      "first_word": "leaves",
+      "second_word": "on"
+    },
+    {
+      "first_word": "on",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "tree"
+    },
+    {
+      "first_word": "spring",
+      "second_word": "often"
+    },
+    {
+      "first_word": "often",
+      "second_word": "brings"
+    },
+    {
+      "first_word": "brings",
+      "second_word": "new"
+    },
+    {
+      "first_word": "new",
+      "second_word": "flowers"
+    },
+    {
+      "first_word": "summer",
+      "second_word": "days"
+    },
+    {
+      "first_word": "days",
+      "second_word": "can"
+    },
+    {
+      "first_word": "be",
+      "second_word": "warm"
+    },
+    {
+      "first_word": "warm",
+      "second_word": "and"
+    },
+    {
+      "first_word": "and",
+      "second_word": "bright"
+    },
+    {
+      "first_word": "autumn",
+      "second_word": "leaves"
+    },
+    {
+      "first_word": "leaves",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "turn"
+    },
+    {
+      "first_word": "turn",
+      "second_word": "many"
+    },
+    {
+      "first_word": "many",
+      "second_word": "colors"
+    },
+    {
+      "first_word": "winter",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "bring"
+    },
+    {
+      "first_word": "bring",
+      "second_word": "cold"
+    },
+    {
+      "first_word": "cold",
+      "second_word": "weather"
+    },
+    {
+      "first_word": "tree",
+      "second_word": "provides"
+    },
+    {
+      "first_word": "provides",
+      "second_word": "shade"
+    },
+    {
+      "first_word": "shade",
+      "second_word": "on"
+    },
+    {
+      "first_word": "a",
+      "second_word": "sunny"
+    },
+    {
+      "first_word": "sunny",
+      "second_word": "day"
+    },
+    {
+      "first_word": "flowers",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "grow"
+    },
+    {
+      "first_word": "grow",
+      "second_word": "in"
+    },
+    {
+      "first_word": "in",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "garden"
+    },
+    {
+      "first_word": "a",
+      "second_word": "forest"
+    },
+    {
+      "first_word": "forest",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "home"
+    },
+    {
+      "first_word": "home",
+      "second_word": "to"
+    },
+    {
+      "first_word": "plants",
+      "second_word": "and"
+    },
+    {
+      "first_word": "and",
+      "second_word": "animals"
+    },
+    {
+      "first_word": "a",
+      "second_word": "river"
+    },
+    {
+      "first_word": "river",
+      "second_word": "carries"
+    },
+    {
+      "first_word": "carries",
+      "second_word": "water"
+    },
+    {
+      "first_word": "water",
+      "second_word": "toward"
+    },
+    {
+      "first_word": "toward",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "lake"
+    },
+    {
+      "first_word": "lake",
+      "second_word": "or"
+    },
+    {
+      "first_word": "or",
+      "second_word": "sea"
+    },
+    {
+      "first_word": "the",
+      "second_word": "ocean"
+    },
+    {
+      "first_word": "ocean",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "large"
+    },
+    {
+      "first_word": "large",
+      "second_word": "and"
+    },
+    {
+      "first_word": "and",
+      "second_word": "full"
+    },
+    {
+      "first_word": "full",
+      "second_word": "of"
+    },
+    {
+      "first_word": "of",
+      "second_word": "life"
+    },
+    {
+      "first_word": "mountains",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "offer"
+    },
+    {
+      "first_word": "offer",
+      "second_word": "beautiful"
+    },
+    {
+      "first_word": "beautiful",
+      "second_word": "views"
+    },
+    {
+      "first_word": "a",
+      "second_word": "park"
+    },
+    {
+      "first_word": "park",
+      "second_word": "is"
+    },
+    {
+      "first_word": "pleasant",
+      "second_word": "place"
+    },
+    {
+      "first_word": "place",
+      "second_word": "for"
+    },
+    {
+      "first_word": "for",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "walk"
+    },
+    {
+      "first_word": "a",
+      "second_word": "dog"
+    },
+    {
+      "first_word": "dog",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "enjoy"
+    },
+    {
+      "first_word": "enjoy",
+      "second_word": "a"
+    },
+    {
+      "first_word": "walk",
+      "second_word": "outside"
+    },
+    {
+      "first_word": "a",
+      "second_word": "cat"
+    },
+    {
+      "first_word": "cat",
+      "second_word": "may"
+    },
+    {
+      "first_word": "may",
+      "second_word": "like"
+    },
+    {
+      "first_word": "like",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "comfortable"
+    },
+    {
+      "first_word": "comfortable",
+      "second_word": "place"
+    },
+    {
+      "first_word": "place",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "rest"
+    },
+    {
+      "first_word": "birds",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "sing"
+    },
+    {
+      "first_word": "sing",
+      "second_word": "in"
+    },
+    {
+      "first_word": "fish",
+      "second_word": "live"
+    },
+    {
+      "first_word": "live",
+      "second_word": "in"
+    },
+    {
+      "first_word": "in",
+      "second_word": "water"
+    },
+    {
+      "first_word": "a",
+      "second_word": "butterfly"
+    },
+    {
+      "first_word": "butterfly",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "visit"
+    },
+    {
+      "first_word": "visit",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "flower"
+    },
+    {
+      "first_word": "animals",
+      "second_word": "need"
+    },
+    {
+      "first_word": "need",
+      "second_word": "food"
+    },
+    {
+      "first_word": "food",
+      "second_word": "water"
+    },
+    {
+      "first_word": "water",
+      "second_word": "and"
+    },
+    {
+      "first_word": "and",
+      "second_word": "care"
+    },
+    {
+      "first_word": "garden",
+      "second_word": "can"
+    },
+    {
+      "first_word": "be",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "peaceful"
+    },
+    {
+      "first_word": "peaceful",
+      "second_word": "place"
+    },
+    {
+      "first_word": "plants",
+      "second_word": "need"
+    },
+    {
+      "first_word": "need",
+      "second_word": "light"
+    },
+    {
+      "first_word": "light",
+      "second_word": "and"
+    },
+    {
+      "first_word": "and",
+      "second_word": "water"
+    },
+    {
+      "first_word": "to",
+      "second_word": "grow"
+    },
+    {
+      "first_word": "a",
+      "second_word": "meal"
+    },
+    {
+      "first_word": "meal",
+      "second_word": "can"
+    },
+    {
+      "first_word": "bring",
+      "second_word": "friends"
+    },
+    {
+      "first_word": "friends",
+      "second_word": "together"
+    },
+    {
+      "first_word": "an",
+      "second_word": "apple"
+    },
+    {
+      "first_word": "apple",
+      "second_word": "is"
+    },
+    {
+      "first_word": "of",
+      "second_word": "fruit"
+    },
+    {
+      "first_word": "a",
+      "second_word": "banana"
+    },
+    {
+      "first_word": "banana",
+      "second_word": "makes"
+    },
+    {
+      "first_word": "makes",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "convenient"
+    },
+    {
+      "first_word": "convenient",
+      "second_word": "snack"
+    },
+    {
+      "first_word": "vegetables",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "add"
+    },
+    {
+      "first_word": "add",
+      "second_word": "color"
+    },
+    {
+      "first_word": "color",
+      "second_word": "to"
+    },
+    {
+      "first_word": "warm",
+      "second_word": "soup"
+    },
+    {
+      "first_word": "soup",
+      "second_word": "can"
+    },
+    {
+      "first_word": "be",
+      "second_word": "comforting"
+    },
+    {
+      "first_word": "bread",
+      "second_word": "can"
+    },
+    {
+      "first_word": "be",
+      "second_word": "baked"
+    },
+    {
+      "first_word": "baked",
+      "second_word": "in"
+    },
+    {
+      "first_word": "in",
+      "second_word": "an"
+    },
+    {
+      "first_word": "an",
+      "second_word": "oven"
+    },
+    {
+      "first_word": "rice",
+      "second_word": "can"
+    },
+    {
+      "first_word": "be",
+      "second_word": "served"
+    },
+    {
+      "first_word": "served",
+      "second_word": "with"
+    },
+    {
+      "first_word": "with",
+      "second_word": "vegetables"
+    },
+    {
+      "first_word": "pizza",
+      "second_word": "can"
+    },
+    {
+      "first_word": "have",
+      "second_word": "many"
+    },
+    {
+      "first_word": "different",
+      "second_word": "toppings"
+    },
+    {
+      "first_word": "a",
+      "second_word": "cup"
+    },
+    {
+      "first_word": "cup",
+      "second_word": "of"
+    },
+    {
+      "first_word": "of",
+      "second_word": "tea"
+    },
+    {
+      "first_word": "tea",
+      "second_word": "can"
+    },
+    {
+      "first_word": "drinking",
+      "second_word": "water"
+    },
+    {
+      "first_word": "water",
+      "second_word": "helps"
+    },
+    {
+      "first_word": "people",
+      "second_word": "stay"
+    },
+    {
+      "first_word": "stay",
+      "second_word": "hydrated"
+    },
+    {
+      "first_word": "cooking",
+      "second_word": "can"
+    },
+    {
+      "first_word": "a",
+      "second_word": "creative"
+    },
+    {
+      "first_word": "creative",
+      "second_word": "hobby"
+    },
+    {
+      "first_word": "sharing",
+      "second_word": "a"
+    },
+    {
+      "first_word": "be",
+      "second_word": "enjoyable"
+    },
+    {
+      "first_word": "music",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "change"
+    },
+    {
+      "first_word": "change",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "mood"
+    },
+    {
+      "first_word": "mood",
+      "second_word": "of"
+    },
+    {
+      "first_word": "of",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "room"
+    },
+    {
+      "first_word": "a",
+      "second_word": "song"
+    },
+    {
+      "first_word": "song",
+      "second_word": "can"
+    },
+    {
+      "first_word": "tell",
+      "second_word": "a"
+    },
+    {
+      "first_word": "playing",
+      "second_word": "an"
+    },
+    {
+      "first_word": "an",
+      "second_word": "instrument"
+    },
+    {
+      "first_word": "instrument",
+      "second_word": "takes"
+    },
+    {
+      "first_word": "takes",
+      "second_word": "practice"
+    },
+    {
+      "first_word": "a",
+      "second_word": "guitar"
+    },
+    {
+      "first_word": "guitar",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "play"
+    },
+    {
+      "first_word": "play",
+      "second_word": "many"
+    },
+    {
+      "first_word": "many",
+      "second_word": "kinds"
+    },
+    {
+      "first_word": "kinds",
+      "second_word": "of"
+    },
+    {
+      "first_word": "of",
+      "second_word": "music"
+    },
+    {
+      "first_word": "a",
+      "second_word": "piano"
+    },
+    {
+      "first_word": "piano",
+      "second_word": "has"
+    },
+    {
+      "first_word": "has",
+      "second_word": "keys"
+    },
+    {
+      "first_word": "keys",
+      "second_word": "for"
+    },
+    {
+      "first_word": "for",
+      "second_word": "different"
+    },
+    {
+      "first_word": "different",
+      "second_word": "notes"
+    },
+    {
+      "first_word": "drawing",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "one"
+    },
+    {
+      "first_word": "one",
+      "second_word": "way"
+    },
+    {
+      "first_word": "way",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "express"
+    },
+    {
+      "first_word": "express",
+      "second_word": "an"
+    },
+    {
+      "first_word": "a",
+      "second_word": "painting"
+    },
+    {
+      "first_word": "painting",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "use"
+    },
+    {
+      "first_word": "use",
+      "second_word": "many"
+    },
+    {
+      "first_word": "a",
+      "second_word": "photograph"
+    },
+    {
+      "first_word": "photograph",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "capture"
+    },
+    {
+      "first_word": "capture",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "special"
+    },
+    {
+      "first_word": "special",
+      "second_word": "moment"
+    },
+    {
+      "first_word": "a",
+      "second_word": "movie"
+    },
+    {
+      "first_word": "movie",
+      "second_word": "can"
+    },
+    {
+      "first_word": "tell",
+      "second_word": "an"
+    },
+    {
+      "first_word": "an",
+      "second_word": "interesting"
+    },
+    {
+      "first_word": "interesting",
+      "second_word": "story"
+    },
+    {
+      "first_word": "a",
+      "second_word": "game"
+    },
+    {
+      "first_word": "game",
+      "second_word": "can"
+    },
+    {
+      "first_word": "be",
+      "second_word": "fun"
+    },
+    {
+      "first_word": "fun",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "play"
+    },
+    {
+      "first_word": "play",
+      "second_word": "with"
+    },
+    {
+      "first_word": "with",
+      "second_word": "friends"
+    },
+    {
+      "first_word": "a",
+      "second_word": "puzzle"
+    },
+    {
+      "first_word": "puzzle",
+      "second_word": "can"
+    },
+    {
+      "first_word": "a",
+      "second_word": "satisfying"
+    },
+    {
+      "first_word": "satisfying",
+      "second_word": "challenge"
+    },
+    {
+      "first_word": "a",
+      "second_word": "sport"
+    },
+    {
+      "first_word": "sport",
+      "second_word": "can"
+    },
+    {
+      "first_word": "bring",
+      "second_word": "people"
+    },
+    {
+      "first_word": "people",
+      "second_word": "together"
+    },
+    {
+      "first_word": "outside",
+      "second_word": "can"
+    },
+    {
+      "first_word": "be",
+      "second_word": "refreshing"
+    },
+    {
+      "first_word": "a",
+      "second_word": "bicycle"
+    },
+    {
+      "first_word": "bicycle",
+      "second_word": "can"
+    },
+    {
+      "first_word": "take",
+      "second_word": "you"
+    },
+    {
+      "first_word": "you",
+      "second_word": "around"
+    },
+    {
+      "first_word": "around",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "neighborhood"
+    },
+    {
+      "first_word": "travel",
+      "second_word": "can"
+    },
+    {
+      "first_word": "introduce",
+      "second_word": "people"
+    },
+    {
+      "first_word": "people",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "new"
+    },
+    {
+      "first_word": "new",
+      "second_word": "places"
+    },
+    {
+      "first_word": "a",
+      "second_word": "map"
+    },
+    {
+      "first_word": "map",
+      "second_word": "can"
+    },
+    {
+      "first_word": "a",
+      "second_word": "destination"
+    },
+    {
+      "first_word": "a",
+      "second_word": "train"
+    },
+    {
+      "first_word": "train",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "carry"
+    },
+    {
+      "first_word": "carry",
+      "second_word": "people"
+    },
+    {
+      "first_word": "people",
+      "second_word": "between"
+    },
+    {
+      "first_word": "between",
+      "second_word": "cities"
+    },
+    {
+      "first_word": "a",
+      "second_word": "trip"
+    },
+    {
+      "first_word": "trip",
+      "second_word": "can"
+    },
+    {
+      "first_word": "be",
+      "second_word": "an"
+    },
+    {
+      "first_word": "an",
+      "second_word": "opportunity"
+    },
+    {
+      "first_word": "opportunity",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "explore"
+    },
+    {
+      "first_word": "a",
+      "second_word": "friend"
+    },
+    {
+      "first_word": "friend",
+      "second_word": "can"
+    },
+    {
+      "first_word": "offer",
+      "second_word": "encouragement"
+    },
+    {
+      "first_word": "kind",
+      "second_word": "words"
+    },
+    {
+      "first_word": "words",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "brighten"
+    },
+    {
+      "first_word": "brighten",
+      "second_word": "someones"
+    },
+    {
+      "first_word": "someones",
+      "second_word": "day"
+    },
+    {
+      "first_word": "listening",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "an"
+    },
+    {
+      "first_word": "an",
+      "second_word": "important"
+    },
+    {
+      "first_word": "important",
+      "second_word": "part"
+    },
+    {
+      "first_word": "a",
+      "second_word": "conversation"
+    },
+    {
+      "first_word": "people",
+      "second_word": "can"
+    },
+    {
+      "first_word": "have",
+      "second_word": "different"
+    },
+    {
+      "first_word": "different",
+      "second_word": "opinions"
+    },
+    {
+      "first_word": "respect",
+      "second_word": "helps"
+    },
+    {
+      "first_word": "people",
+      "second_word": "discuss"
+    },
+    {
+      "first_word": "discuss",
+      "second_word": "different"
+    },
+    {
+      "first_word": "different",
+      "second_word": "ideas"
+    },
+    {
+      "first_word": "asking",
+      "second_word": "for"
+    },
+    {
+      "first_word": "for",
+      "second_word": "help"
+    },
+    {
+      "first_word": "help",
+      "second_word": "is"
+    },
+    {
+      "first_word": "a",
+      "second_word": "sensible"
+    },
+    {
+      "first_word": "sensible",
+      "second_word": "choice"
+    },
+    {
+      "first_word": "a",
+      "second_word": "team"
+    },
+    {
+      "first_word": "team",
+      "second_word": "can"
+    },
+    {
+      "first_word": "work",
+      "second_word": "together"
+    },
+    {
+      "first_word": "together",
+      "second_word": "on"
+    },
+    {
+      "first_word": "a",
+      "second_word": "project"
+    },
+    {
+      "first_word": "small",
+      "second_word": "goal"
+    },
+    {
+      "first_word": "goal",
+      "second_word": "can"
+    },
+    {
+      "first_word": "to",
+      "second_word": "steady"
+    },
+    {
+      "first_word": "steady",
+      "second_word": "progress"
+    },
+    {
+      "first_word": "taking",
+      "second_word": "a"
+    },
+    {
+      "first_word": "break",
+      "second_word": "can"
+    },
+    {
+      "first_word": "you",
+      "second_word": "feel"
+    },
+    {
+      "first_word": "feel",
+      "second_word": "refreshed"
+    },
+    {
+      "first_word": "getting",
+      "second_word": "enough"
+    },
+    {
+      "first_word": "enough",
+      "second_word": "sleep"
+    },
+    {
+      "first_word": "sleep",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "important"
+    },
+    {
+      "first_word": "a",
+      "second_word": "healthy"
+    },
+    {
+      "first_word": "healthy",
+      "second_word": "routine"
+    },
+    {
+      "first_word": "routine",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "include"
+    },
+    {
+      "first_word": "include",
+      "second_word": "time"
+    },
+    {
+      "first_word": "a",
+      "second_word": "smile"
+    },
+    {
+      "first_word": "smile",
+      "second_word": "can"
+    },
+    {
+      "first_word": "a",
+      "second_word": "greeting"
+    },
+    {
+      "first_word": "greeting",
+      "second_word": "feel"
+    },
+    {
+      "first_word": "feel",
+      "second_word": "warm"
+    },
+    {
+      "first_word": "curiosity",
+      "second_word": "encourages"
+    },
+    {
+      "first_word": "encourages",
+      "second_word": "us"
+    },
+    {
+      "first_word": "us",
+      "second_word": "to"
+    },
+    {
+      "first_word": "ask",
+      "second_word": "questions"
+    },
+    {
+      "first_word": "creativity",
+      "second_word": "can"
+    },
+    {
+      "first_word": "find",
+      "second_word": "new"
+    },
+    {
+      "first_word": "new",
+      "second_word": "approaches"
+    },
+    {
+      "first_word": "a",
+      "second_word": "difficult"
+    },
+    {
+      "first_word": "difficult",
+      "second_word": "task"
+    },
+    {
+      "first_word": "task",
+      "second_word": "easier"
+    },
+    {
+      "first_word": "there",
+      "second_word": "are"
+    },
+    {
+      "first_word": "are",
+      "second_word": "many"
+    },
+    {
+      "first_word": "many",
+      "second_word": "ways"
+    },
+    {
+      "first_word": "learn",
+      "second_word": "a"
+    },
+    {
+      "first_word": "a",
+      "second_word": "new"
+    },
+    {
+      "first_word": "new",
+      "second_word": "skill"
+    },
+    {
+      "first_word": "start",
+      "second_word": "with"
+    },
+    {
+      "first_word": "with",
+      "second_word": "one"
+    },
+    {
+      "first_word": "one",
+      "second_word": "simple"
+    },
+    {
+      "first_word": "simple",
+      "second_word": "example"
+    },
+    {
+      "first_word": "can",
+      "second_word": "look"
+    },
+    {
+      "first_word": "look",
+      "second_word": "at"
+    },
+    {
+      "first_word": "at",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "problem"
+    },
+    {
+      "first_word": "problem",
+      "second_word": "together"
+    },
+    {
+      "first_word": "let",
+      "second_word": "us"
+    },
+    {
+      "first_word": "us",
+      "second_word": "think"
+    },
+    {
+      "first_word": "think",
+      "second_word": "about"
+    },
+    {
+      "first_word": "about",
+      "second_word": "what"
+    },
+    {
+      "first_word": "what",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "try"
+    },
+    {
+      "first_word": "try",
+      "second_word": "next"
+    },
+    {
+      "first_word": "i",
+      "second_word": "can"
+    },
+    {
+      "first_word": "you",
+      "second_word": "explore"
+    },
+    {
+      "first_word": "explore",
+      "second_word": "that"
+    },
+    {
+      "first_word": "that",
+      "second_word": "topic"
+    },
+    {
+      "first_word": "me",
+      "second_word": "more"
+    },
+    {
+      "first_word": "more",
+      "second_word": "about"
+    },
+    {
+      "first_word": "about",
+      "second_word": "your"
+    },
+    {
+      "first_word": "your",
+      "second_word": "idea"
+    },
+    {
+      "first_word": "what",
+      "second_word": "kind"
+    },
+    {
+      "first_word": "music",
+      "second_word": "do"
+    },
+    {
+      "first_word": "do",
+      "second_word": "you"
+    },
+    {
+      "first_word": "you",
+      "second_word": "enjoy"
+    },
+    {
+      "first_word": "your",
+      "second_word": "favorite"
+    },
+    {
+      "first_word": "favorite",
+      "second_word": "book"
+    },
+    {
+      "first_word": "learn",
+      "second_word": "today"
+    },
+    {
+      "first_word": "how",
+      "second_word": "do"
+    },
+    {
+      "first_word": "to",
+      "second_word": "spend"
+    },
+    {
+      "first_word": "spend",
+      "second_word": "your"
+    },
+    {
+      "first_word": "your",
+      "second_word": "free"
+    },
+    {
+      "first_word": "free",
+      "second_word": "time"
+    },
+    {
+      "first_word": "enjoy",
+      "second_word": "solving"
+    },
+    {
+      "first_word": "solving",
+      "second_word": "puzzles"
+    },
+    {
+      "first_word": "have",
+      "second_word": "you"
+    },
+    {
+      "first_word": "you",
+      "second_word": "tried"
+    },
+    {
+      "first_word": "tried",
+      "second_word": "a"
+    },
+    {
+      "first_word": "new",
+      "second_word": "hobby"
+    },
+    {
+      "first_word": "hobby",
+      "second_word": "recently"
+    },
+    {
+      "first_word": "what",
+      "second_word": "are"
+    },
+    {
+      "first_word": "you",
+      "second_word": "working"
+    },
+    {
+      "first_word": "working",
+      "second_word": "on"
+    },
+    {
+      "first_word": "on",
+      "second_word": "today"
+    },
+    {
+      "first_word": "how",
+      "second_word": "can"
+    },
+    {
+      "first_word": "can",
+      "second_word": "i"
+    },
+    {
+      "first_word": "i",
+      "second_word": "help"
+    },
+    {
+      "first_word": "with",
+      "second_word": "your"
+    },
+    {
+      "first_word": "your",
+      "second_word": "project"
+    },
+    {
+      "first_word": "which",
+      "second_word": "game"
+    },
+    {
+      "first_word": "game",
+      "second_word": "do"
+    },
+    {
+      "first_word": "enjoy",
+      "second_word": "playing"
+    },
+    {
+      "first_word": "why",
+      "second_word": "do"
+    },
+    {
+      "first_word": "you",
+      "second_word": "find"
+    },
+    {
+      "first_word": "find",
+      "second_word": "that"
+    },
+    {
+      "first_word": "topic",
+      "second_word": "interesting"
+    },
+    {
+      "first_word": "where",
+      "second_word": "would"
+    },
+    {
+      "first_word": "to",
+      "second_word": "travel"
+    },
+    {
+      "first_word": "when",
+      "second_word": "do"
+    },
+    {
+      "first_word": "you",
+      "second_word": "usually"
+    },
+    {
+      "first_word": "usually",
+      "second_word": "read"
+    },
+    {
+      "first_word": "read",
+      "second_word": "a"
+    },
+    {
+      "first_word": "i",
+      "second_word": "like"
+    },
+    {
+      "first_word": "like",
+      "second_word": "exploring"
+    },
+    {
+      "first_word": "exploring",
+      "second_word": "ideas"
+    },
+    {
+      "first_word": "ideas",
+      "second_word": "with"
+    },
+    {
+      "first_word": "enjoy",
+      "second_word": "seeing"
+    },
+    {
+      "first_word": "seeing",
+      "second_word": "people"
+    },
+    {
+      "first_word": "people",
+      "second_word": "create"
+    },
+    {
+      "first_word": "create",
+      "second_word": "things"
+    },
+    {
+      "first_word": "i",
+      "second_word": "think"
+    },
+    {
+      "first_word": "think",
+      "second_word": "learning"
+    },
+    {
+      "first_word": "learning",
+      "second_word": "can"
+    },
+    {
+      "first_word": "an",
+      "second_word": "adventure"
+    },
+    {
+      "first_word": "project",
+      "second_word": "goes"
+    },
+    {
+      "first_word": "you",
+      "second_word": "think"
+    },
+    {
+      "first_word": "think",
+      "second_word": "through"
+    },
+    {
+      "first_word": "can",
+      "second_word": "discuss"
+    },
+    {
+      "first_word": "discuss",
+      "second_word": "music"
+    },
+    {
+      "first_word": "music",
+      "second_word": "games"
+    },
+    {
+      "first_word": "games",
+      "second_word": "or"
+    },
+    {
+      "first_word": "or",
+      "second_word": "science"
+    },
+    {
+      "first_word": "about",
+      "second_word": "books"
+    },
+    {
+      "first_word": "books",
+      "second_word": "or"
+    },
+    {
+      "first_word": "or",
+      "second_word": "movies"
+    },
+    {
+      "first_word": "there",
+      "second_word": "is"
+    },
+    {
+      "first_word": "is",
+      "second_word": "always"
+    },
+    {
+      "first_word": "always",
+      "second_word": "another"
+    },
+    {
+      "first_word": "another",
+      "second_word": "idea"
+    },
+    {
+      "first_word": "idea",
+      "second_word": "to"
+    },
+    {
+      "first_word": "that",
+      "second_word": "sounds"
+    },
+    {
+      "first_word": "sounds",
+      "second_word": "like"
+    },
+    {
+      "first_word": "like",
+      "second_word": "an"
+    },
+    {
+      "first_word": "interesting",
+      "second_word": "topic"
+    },
+    {
+      "first_word": "i",
+      "second_word": "would"
+    },
+    {
+      "first_word": "would",
+      "second_word": "like"
+    },
+    {
+      "first_word": "to",
+      "second_word": "hear"
+    },
+    {
+      "first_word": "hear",
+      "second_word": "your"
+    },
+    {
+      "first_word": "your",
+      "second_word": "thoughts"
+    },
+    {
+      "first_word": "useful",
+      "second_word": "to"
+    },
+    {
+      "first_word": "to",
+      "second_word": "consider"
+    },
+    {
+      "first_word": "consider",
+      "second_word": "another"
+    },
+    {
+      "first_word": "another",
+      "second_word": "perspective"
+    },
+    {
+      "first_word": "for",
+      "second_word": "explaining"
+    },
+    {
+      "first_word": "explaining",
+      "second_word": "your"
+    },
+    {
+      "first_word": "we",
+      "second_word": "had"
+    },
+    {
+      "first_word": "had",
+      "second_word": "this"
+    },
+    {
+      "first_word": "this",
+      "second_word": "conversation"
+    },
+    {
+      "first_word": "you",
+      "second_word": "ok"
+    },
+    {
+      "first_word": "am",
+      "second_word": "doing"
+    },
+    {
+      "first_word": "doing",
+      "second_word": "great"
+    },
+    {
+      "first_word": "i",
+      "second_word": "dont"
+    },
+    {
+      "first_word": "dont",
+      "second_word": "remember"
+    },
+    {
+      "first_word": "adventure",
+      "second_word": "what"
+    },
+    {
+      "first_word": "what",
+      "second_word": "was"
+    },
+    {
+      "first_word": "was",
+      "second_word": "it"
+    },
+    {
+      "first_word": "is",
+      "second_word": "the"
+    },
+    {
+      "first_word": "the",
+      "second_word": "square"
+    },
+    {
+      "first_word": "square",
+      "second_word": "root"
+    },
+    {
+      "first_word": "root",
+      "second_word": "of"
+    },
+    {
+      "first_word": "of",
+      "second_word": "10"
+    },
+    {
+      "first_word": "the",
+      "second_word": "quare"
+    },
+    {
+      "first_word": "quare",
+      "second_word": "root"
+    },
+    {
+      "first_word": "of",
+      "second_word": "24"
+    },
+    {
+      "first_word": "how",
+      "second_word": "old"
+    },
+    {
+      "first_word": "old",
+      "second_word": "are"
+    }
+  ],
+  "bad_starters": {
+    "how": -5,
+    "are": -700,
+    "you": 28,
+    "what": -9,
+    "is": 32,
+    "your": 15,
+    "name": 9,
+    "going": 2,
+    "to": 37,
+    "respond": 1,
+    "differently": 1,
+    "youok": 708,
+    "hello": -1,
+    "it": 1,
+    "nice": 2,
+    "meet": 1,
+    "hi": -1,
+    "i": -11,
+    "am": 7,
+    "glad": 2,
+    "we": -5,
+    "can": 83,
+    "chat": 3,
+    "hey": -1,
+    "day": 6,
+    "good": -2,
+    "morning": 3,
+    "hope": 3,
+    "goes": 2,
+    "well": 3,
+    "evening": 2,
+    "see": 1,
+    "welcome": 1,
+    "back": 1,
+    "would": 4,
+    "like": 8,
+    "discuss": 3,
+    "ready": 1,
+    "listen": 1,
+    "ideas": 3,
+    "talk": 2,
+    "about": 4,
+    "many": 9,
+    "different": 6,
+    "things": 2,
+    "thank": -2,
+    "for": 8,
+    "spending": 1,
+    "time": 6,
+    "with": 10,
+    "me": 4,
+    "happy": 1,
+    "help": 12,
+    "goodbye": -1,
+    "now": 1,
+    "and": 11,
+    "take": 4,
+    "care": 2,
+    "later": 2,
+    "have": 4,
+    "a": 2,
+    "pleasant": 2,
+    "feeling": 1,
+    "today": 3,
+    "okay": 1,
+    "break": 2,
+    "little": 1,
+    "patience": 0,
+    "difficult": 2,
+    "tasks": 1,
+    "work": 3,
+    "through": 3,
+    "one": 5,
+    "step": 2,
+    "at": 4,
+    "questions": 5,
+    "always": 2,
+    "here": 1,
+    "appreciate": 1,
+    "thoughtful": 1,
+    "share": 3,
+    "an": 11,
+    "idea": 8,
+    "enjoy": 6,
+    "learning": 2,
+    "from": 3,
+    "our": 1,
+    "conversation": 3,
+    "my": -1,
+    "small": 1,
+    "bot": 1,
+    "computer": 3,
+    "program": 3,
+    "that": 2,
+    "connects": 3,
+    "words": 3,
+    "learn": 4,
+    "patterns": 2,
+    "the": 10,
+    "sentences": 1,
+    "responses": 2,
+    "come": 1,
+    "learned": 1,
+    "use": 2,
+    "feedback": 1,
+    "improve": 1,
+    "tell": 2,
+    "when": 0,
+    "reply": 1,
+    "useful": 5,
+    "follows": 1,
+    "instructions": 2,
+    "written": 1,
+    "in": 10,
+    "code": 3,
+    "store": 1,
+    "information": 3,
+    "memory": 1,
+    "python": -1,
+    "programming": 1,
+    "language": 1,
+    "function": 1,
+    "performs": 1,
+    "specific": 1,
+    "task": 2,
+    "variable": 1,
+    "gives": 2,
+    "value": 1,
+    "list": 1,
+    "hold": 2,
+    "several": 1,
+    "values": 2,
+    "dictionary": 1,
+    "keys": 2,
+    "loop": 1,
+    "repeats": 2,
+    "set": 1,
+    "of": 12,
+    "class": 1,
+    "describes": 2,
+    "kind": 2,
+    "object": 2,
+    "data": 1,
+    "behavior": 2,
+    "error": 2,
+    "us": 6,
+    "find": 4,
+    "problem": 4,
+    "testing": -1,
+    "reveal": 1,
+    "unexpected": 1,
+    "changes": 1,
+    "make": 4,
+    "easier": 3,
+    "understand": 1,
+    "clear": 1,
+    "makes": 2,
+    "read": 2,
+    "solve": 2,
+    "piece": 1,
+    "reading": -2,
+    "message": 1,
+    "first": 1,
+    "saving": -1,
+    "file": 1,
+    "keeps": 1,
+    "keyboard": 1,
+    "lets": 2,
+    "enter": 1,
+    "text": 1,
+    "screen": 1,
+    "displays": 1,
+    "messages": 1,
+    "pictures": 1,
+    "button": 1,
+    "start": 3,
+    "action": 1,
+    "perform": 1,
+    "calculations": 1,
+    "quickly": 1,
+    "internet": 1,
+    "computers": 1,
+    "around": 2,
+    "world": 1,
+    "website": 1,
+    "visitors": 1,
+    "browser": 1,
+    "opens": 1,
+    "pages": 1,
+    "on": 6,
+    "web": 1,
+    "network": 1,
+    "devices": 1,
+    "lead": 2,
+    "discoveries": 1,
+    "example": 2,
+    "clearer": 1,
+    "practice": 0,
+    "helps": 4,
+    "people": 6,
+    "develop": 1,
+    "new": 7,
+    "skills": 1,
+    "something": 1,
+    "mistakes": -1,
+    "be": 16,
+    "part": 2,
+    "process": 1,
+    "fine": 1,
+    "ask": 2,
+    "another": 4,
+    "explanation": 1,
+    "teacher": 1,
+    "guide": 1,
+    "student": 1,
+    "lesson": 1,
+    "book": 3,
+    "introduce": 2,
+    "fascinating": 1,
+    "subject": 1,
+    "library": 1,
+    "has": 3,
+    "books": 2,
+    "topics": 1,
+    "writing": -1,
+    "notes": 2,
+    "remember": 3,
+    "story": 3,
+    "inspire": 1,
+    "imagination": 1,
+    "question": 2,
+    "more": 2,
+    "than": 1,
+    "answer": 1,
+    "compare": 1,
+    "ways": 2,
+    "careful": -1,
+    "observation": 1,
+    "science": 2,
+    "experiment": 1,
+    "test": 1,
+    "scientist": 1,
+    "gathers": 1,
+    "evidence": 1,
+    "asks": 1,
+    "mathematics": -1,
+    "relationships": 1,
+    "addition": -1,
+    "combines": 1,
+    "numbers": 2,
+    "into": 2,
+    "total": 1,
+    "subtraction": -1,
+    "finds": 1,
+    "difference": 1,
+    "between": 2,
+    "multiplication": -1,
+    "equal": 2,
+    "groups": 2,
+    "division": -1,
+    "shares": 1,
+    "quantity": 1,
+    "circle": 1,
+    "round": 1,
+    "shape": 1,
+    "square": 2,
+    "four": 1,
+    "sides": 1,
+    "calendar": 1,
+    "track": 1,
+    "days": 2,
+    "clock": 1,
+    "shows": 1,
+    "fresh": 1,
+    "quiet": 1,
+    "relaxing": 2,
+    "tomorrow": -1,
+    "chance": 1,
+    "sun": 1,
+    "brings": 2,
+    "light": 2,
+    "during": 1,
+    "moon": 1,
+    "seen": 1,
+    "night": 2,
+    "sky": 3,
+    "stars": -1,
+    "appear": 1,
+    "clouds": -1,
+    "move": 2,
+    "across": 1,
+    "blue": 1,
+    "rain": -1,
+    "water": 6,
+    "plants": 1,
+    "snow": -1,
+    "cover": 1,
+    "ground": 1,
+    "winter": 0,
+    "wind": 1,
+    "leaves": 2,
+    "tree": 2,
+    "spring": -1,
+    "often": 1,
+    "flowers": 0,
+    "summer": -1,
+    "warm": 1,
+    "bright": 1,
+    "autumn": -1,
+    "turn": 1,
+    "colors": 2,
+    "bring": 3,
+    "cold": 1,
+    "weather": 1,
+    "provides": 1,
+    "shade": 1,
+    "sunny": 1,
+    "grow": 2,
+    "garden": 2,
+    "forest": 1,
+    "home": 1,
+    "animals": 0,
+    "river": 1,
+    "carries": 1,
+    "toward": 1,
+    "lake": 1,
+    "or": 3,
+    "sea": 1,
+    "ocean": 1,
+    "large": 1,
+    "full": 1,
+    "life": 1,
+    "mountains": -1,
+    "offer": 2,
+    "beautiful": 1,
+    "views": 1,
+    "park": 1,
+    "place": 3,
+    "walk": 3,
+    "dog": 1,
+    "outside": 2,
+    "cat": 1,
+    "may": 1,
+    "comfortable": 1,
+    "rest": 2,
+    "birds": -1,
+    "sing": 1,
+    "fish": -1,
+    "live": 1,
+    "butterfly": 1,
+    "visit": 1,
+    "flower": 1,
+    "need": 2,
+    "food": 1,
+    "peaceful": 1,
+    "meal": 3,
+    "friends": 3,
+    "together": 4,
+    "apple": 1,
+    "fruit": 1,
+    "banana": 1,
+    "convenient": 1,
+    "snack": 1,
+    "vegetables": 0,
+    "add": 1,
+    "color": 1,
+    "soup": 1,
+    "comforting": 1,
+    "bread": -1,
+    "baked": 1,
+    "oven": 1,
+    "rice": -1,
+    "served": 1,
+    "pizza": -1,
+    "toppings": 1,
+    "cup": 1,
+    "tea": 1,
+    "drinking": -1,
+    "stay": 1,
+    "hydrated": 1,
+    "cooking": -1,
+    "creative": 1,
+    "hobby": 2,
+    "sharing": -1,
+    "enjoyable": 1,
+    "music": 2,
+    "change": 1,
+    "mood": 1,
+    "room": 1,
+    "song": 1,
+    "playing": 0,
+    "instrument": 1,
+    "takes": 1,
+    "guitar": 1,
+    "play": 2,
+    "kinds": 1,
+    "piano": 1,
+    "drawing": -1,
+    "way": 1,
+    "express": 1,
+    "painting": 1,
+    "photograph": 1,
+    "capture": 1,
+    "special": 1,
+    "moment": 1,
+    "movie": 1,
+    "interesting": 3,
+    "game": 2,
+    "fun": 1,
+    "puzzle": 1,
+    "satisfying": 1,
+    "challenge": 1,
+    "sport": 1,
+    "refreshing": 1,
+    "bicycle": 1,
+    "neighborhood": 1,
+    "travel": 0,
+    "places": 1,
+    "map": 1,
+    "destination": 1,
+    "train": 1,
+    "carry": 1,
+    "cities": 1,
+    "trip": 1,
+    "opportunity": 1,
+    "explore": 3,
+    "friend": 1,
+    "encouragement": 1,
+    "brighten": 1,
+    "someones": 1,
+    "listening": -1,
+    "important": 2,
+    "opinions": 1,
+    "respect": -1,
+    "asking": -1,
+    "sensible": 1,
+    "choice": 1,
+    "team": 1,
+    "project": 3,
+    "goal": 1,
+    "steady": 1,
+    "progress": 1,
+    "taking": -1,
+    "feel": 2,
+    "refreshed": 1,
+    "getting": -1,
+    "enough": 1,
+    "sleep": 1,
+    "healthy": 1,
+    "routine": 1,
+    "include": 1,
+    "smile": 1,
+    "greeting": 1,
+    "curiosity": -1,
+    "encourages": 1,
+    "creativity": -1,
+    "approaches": 1,
+    "there": -2,
+    "skill": 1,
+    "simple": 1,
+    "look": 1,
+    "let": -1,
+    "think": 3,
+    "try": 1,
+    "next": 1,
+    "topic": 3,
+    "do": 4,
+    "favorite": 1,
+    "spend": 1,
+    "free": 1,
+    "solving": 1,
+    "puzzles": 1,
+    "tried": 1,
+    "recently": 1,
+    "working": 1,
+    "which": -1,
+    "why": -1,
+    "where": -1,
+    "usually": 1,
+    "exploring": 1,
+    "seeing": 1,
+    "create": 1,
+    "adventure": 3,
+    "games": 1,
+    "movies": 1,
+    "sounds": 1,
+    "hear": 1,
+    "thoughts": 1,
+    "consider": 1,
+    "perspective": 1,
+    "explaining": 1,
+    "had": 1,
+    "this": 1,
+    "ok": 2,
+    "doing": 1,
+    "great": 1,
+    "dont": 2,
+    "was": 2,
+    "root": 2,
+    "10": 1,
+    "quare": 1,
+    "24": 1,
+    "old": 1
+  },
+  "bad_endings": {
+    "how": 7,
+    "are": 722,
+    "you": 20,
+    "what": 17,
+    "is": 32,
+    "your": 19,
+    "name": -1,
+    "going": 0,
+    "to": 37,
+    "respond": 1,
+    "differently": -1,
+    "youok": -708,
+    "hello": 1,
+    "it": 3,
+    "nice": 2,
+    "meet": 1,
+    "hi": 1,
+    "i": 25,
+    "am": 7,
+    "glad": 2,
+    "we": 9,
+    "can": 83,
+    "chat": -1,
+    "hey": 1,
+    "day": -2,
+    "good": 4,
+    "morning": 1,
+    "hope": 3,
+    "goes": 2,
+    "well": -1,
+    "evening": 2,
+    "see": 1,
+    "welcome": 3,
+    "back": 1,
+    "would": 4,
+    "like": 8,
+    "discuss": 1,
+    "ready": 1,
+    "listen": 1,
+    "ideas": -1,
+    "talk": 2,
+    "about": 4,
+    "many": 9,
+    "different": 6,
+    "things": -2,
+    "thank": 2,
+    "for": 8,
+    "spending": 1,
+    "time": -4,
+    "with": 10,
+    "me": 0,
+    "happy": 1,
+    "help": 10,
+    "goodbye": 1,
+    "now": 1,
+    "and": 11,
+    "take": 4,
+    "care": -2,
+    "later": 0,
+    "have": 6,
+    "a": 116,
+    "pleasant": 2,
+    "feeling": 1,
+    "today": -3,
+    "okay": 1,
+    "break": 0,
+    "little": 1,
+    "patience": 2,
+    "difficult": 2,
+    "tasks": -1,
+    "work": 3,
+    "through": 3,
+    "one": 5,
+    "step": 0,
+    "at": 4,
+    "questions": -1,
+    "always": 2,
+    "here": -1,
+    "appreciate": 1,
+    "thoughtful": 1,
+    "share": 3,
+    "an": 21,
+    "idea": -2,
+    "enjoy": 4,
+    "learning": 4,
+    "from": 3,
+    "our": 1,
+    "conversation": -3,
+    "my": 3,
+    "small": 3,
+    "bot": -1,
+    "computer": 3,
+    "program": 3,
+    "that": 4,
+    "connects": 3,
+    "words": 1,
+    "learn": 2,
+    "patterns": 2,
+    "the": 22,
+    "sentences": 1,
+    "responses": 0,
+    "come": 1,
+    "learned": -1,
+    "use": 2,
+    "feedback": 1,
+    "improve": 1,
+    "tell": 4,
+    "when": 2,
+    "reply": 1,
+    "useful": 3,
+    "follows": 1,
+    "instructions": 0,
+    "written": 1,
+    "in": 10,
+    "code": 1,
+    "store": 1,
+    "information": 1,
+    "memory": -1,
+    "python": 1,
+    "programming": 1,
+    "language": -1,
+    "function": 1,
+    "performs": 1,
+    "specific": 1,
+    "task": 0,
+    "variable": 1,
+    "gives": 2,
+    "value": -1,
+    "list": 1,
+    "hold": 2,
+    "several": 1,
+    "values": -2,
+    "dictionary": 1,
+    "keys": 2,
+    "loop": 1,
+    "repeats": 2,
+    "set": 1,
+    "of": 12,
+    "class": 1,
+    "describes": 2,
+    "kind": 4,
+    "object": 0,
+    "data": 1,
+    "behavior": -2,
+    "error": 2,
+    "us": 6,
+    "find": 4,
+    "problem": 0,
+    "testing": 1,
+    "reveal": 1,
+    "unexpected": 1,
+    "changes": 1,
+    "make": 4,
+    "easier": 1,
+    "understand": -1,
+    "clear": 1,
+    "makes": 2,
+    "read": 0,
+    "solve": 2,
+    "piece": 1,
+    "reading": 2,
+    "message": 1,
+    "first": 1,
+    "saving": 1,
+    "file": 1,
+    "keeps": 1,
+    "keyboard": 1,
+    "lets": 2,
+    "enter": 1,
+    "text": -1,
+    "screen": 1,
+    "displays": 1,
+    "messages": 1,
+    "pictures": -1,
+    "button": 1,
+    "start": 3,
+    "action": -1,
+    "perform": 1,
+    "calculations": 1,
+    "quickly": -1,
+    "internet": 1,
+    "computers": 1,
+    "around": 2,
+    "world": -1,
+    "website": 1,
+    "visitors": -1,
+    "browser": 1,
+    "opens": 1,
+    "pages": 1,
+    "on": 6,
+    "web": -1,
+    "network": 1,
+    "devices": 1,
+    "lead": 2,
+    "discoveries": -1,
+    "example": 0,
+    "clearer": -1,
+    "practice": 0,
+    "helps": 4,
+    "people": 8,
+    "develop": 1,
+    "new": 7,
+    "skills": -1,
+    "something": 1,
+    "mistakes": 1,
+    "be": 16,
+    "part": 2,
+    "process": -1,
+    "fine": 1,
+    "ask": 2,
+    "another": 4,
+    "explanation": -1,
+    "teacher": 1,
+    "guide": 1,
+    "student": 1,
+    "lesson": -1,
+    "book": -1,
+    "introduce": 2,
+    "fascinating": 1,
+    "subject": -1,
+    "library": 1,
+    "has": 3,
+    "books": 2,
+    "topics": -1,
+    "writing": 1,
+    "notes": 0,
+    "remember": 3,
+    "story": -1,
+    "inspire": 1,
+    "imagination": -1,
+    "question": 0,
+    "more": 2,
+    "than": 1,
+    "answer": -1,
+    "compare": 1,
+    "ways": 2,
+    "careful": 1,
+    "observation": 1,
+    "science": -2,
+    "experiment": 1,
+    "test": 1,
+    "scientist": 1,
+    "gathers": 1,
+    "evidence": 1,
+    "asks": 1,
+    "mathematics": 1,
+    "relationships": -1,
+    "addition": 1,
+    "combines": 1,
+    "numbers": 0,
+    "into": 2,
+    "total": -1,
+    "subtraction": 1,
+    "finds": 1,
+    "difference": 1,
+    "between": 2,
+    "multiplication": 1,
+    "equal": 2,
+    "groups": -2,
+    "division": 1,
+    "shares": 1,
+    "quantity": 1,
+    "circle": 1,
+    "round": 1,
+    "shape": -1,
+    "square": 2,
+    "four": 1,
+    "sides": -1,
+    "calendar": 1,
+    "track": 1,
+    "days": 0,
+    "clock": 1,
+    "shows": 1,
+    "fresh": -1,
+    "quiet": 1,
+    "relaxing": -2,
+    "tomorrow": 1,
+    "chance": 1,
+    "sun": 1,
+    "brings": 2,
+    "light": 2,
+    "during": 1,
+    "moon": 1,
+    "seen": 1,
+    "night": 0,
+    "sky": -1,
+    "stars": 1,
+    "appear": 1,
+    "clouds": 1,
+    "move": 2,
+    "across": 1,
+    "blue": 1,
+    "rain": 1,
+    "water": 4,
+    "plants": 1,
+    "snow": 1,
+    "cover": 1,
+    "ground": 1,
+    "winter": 0,
+    "wind": 1,
+    "leaves": 2,
+    "tree": 0,
+    "spring": 1,
+    "often": 1,
+    "flowers": 0,
+    "summer": 1,
+    "warm": 1,
+    "bright": -1,
+    "autumn": 1,
+    "turn": 1,
+    "colors": -2,
+    "bring": 3,
+    "cold": 1,
+    "weather": -1,
+    "provides": 1,
+    "shade": 1,
+    "sunny": 1,
+    "grow": 0,
+    "garden": 0,
+    "forest": 1,
+    "home": 1,
+    "animals": 0,
+    "river": 1,
+    "carries": 1,
+    "toward": 1,
+    "lake": 1,
+    "or": 3,
+    "sea": -1,
+    "ocean": 1,
+    "large": 1,
+    "full": 1,
+    "life": -1,
+    "mountains": 1,
+    "offer": 2,
+    "beautiful": 1,
+    "views": -1,
+    "park": 1,
+    "place": 1,
+    "walk": 1,
+    "dog": 1,
+    "outside": 0,
+    "cat": 1,
+    "may": 1,
+    "comfortable": 1,
+    "rest": -2,
+    "birds": 1,
+    "sing": 1,
+    "fish": 1,
+    "live": 1,
+    "butterfly": 1,
+    "visit": 1,
+    "flower": -1,
+    "need": 2,
+    "food": 1,
+    "peaceful": 1,
+    "meal": 1,
+    "friends": -1,
+    "together": -2,
+    "apple": 1,
+    "fruit": -1,
+    "banana": 1,
+    "convenient": 1,
+    "snack": -1,
+    "vegetables": 0,
+    "add": 1,
+    "color": 1,
+    "soup": 1,
+    "comforting": -1,
+    "bread": 1,
+    "baked": 1,
+    "oven": -1,
+    "rice": 1,
+    "served": 1,
+    "pizza": 1,
+    "toppings": -1,
+    "cup": 1,
+    "tea": 1,
+    "drinking": 1,
+    "stay": 1,
+    "hydrated": -1,
+    "cooking": 1,
+    "creative": 1,
+    "hobby": 0,
+    "sharing": 1,
+    "enjoyable": -1,
+    "music": 2,
+    "change": 1,
+    "mood": 1,
+    "room": -1,
+    "song": 1,
+    "playing": 0,
+    "instrument": 1,
+    "takes": 1,
+    "guitar": 1,
+    "play": 2,
+    "kinds": 1,
+    "piano": 1,
+    "drawing": 1,
+    "way": 1,
+    "express": 1,
+    "painting": 1,
+    "photograph": 1,
+    "capture": 1,
+    "special": 1,
+    "moment": -1,
+    "movie": 1,
+    "interesting": 1,
+    "game": 2,
+    "fun": 1,
+    "puzzle": 1,
+    "satisfying": 1,
+    "challenge": -1,
+    "sport": 1,
+    "refreshing": -1,
+    "bicycle": 1,
+    "neighborhood": -1,
+    "travel": 0,
+    "places": -1,
+    "map": 1,
+    "destination": -1,
+    "train": 1,
+    "carry": 1,
+    "cities": -1,
+    "trip": 1,
+    "opportunity": 1,
+    "explore": -1,
+    "friend": 1,
+    "encouragement": -1,
+    "brighten": 1,
+    "someones": 1,
+    "listening": 1,
+    "important": 0,
+    "opinions": -1,
+    "respect": 1,
+    "asking": 1,
+    "sensible": 1,
+    "choice": -1,
+    "team": 1,
+    "project": -1,
+    "goal": 1,
+    "steady": 1,
+    "progress": -1,
+    "taking": 1,
+    "feel": 2,
+    "refreshed": -1,
+    "getting": 1,
+    "enough": 1,
+    "sleep": 1,
+    "healthy": 1,
+    "routine": 1,
+    "include": 1,
+    "smile": 1,
+    "greeting": 1,
+    "curiosity": 1,
+    "encourages": 1,
+    "creativity": 1,
+    "approaches": -1,
+    "there": 2,
+    "skill": -1,
+    "simple": 1,
+    "look": 1,
+    "let": 1,
+    "think": 3,
+    "try": 1,
+    "next": -1,
+    "topic": -1,
+    "do": 6,
+    "favorite": 1,
+    "spend": 1,
+    "free": 1,
+    "solving": 1,
+    "puzzles": -1,
+    "tried": 1,
+    "recently": -1,
+    "working": 1,
+    "which": 1,
+    "why": 1,
+    "where": 1,
+    "usually": 1,
+    "exploring": 1,
+    "seeing": 1,
+    "create": 1,
+    "adventure": 1,
+    "games": 1,
+    "movies": -1,
+    "sounds": 1,
+    "hear": 1,
+    "thoughts": -1,
+    "consider": 1,
+    "perspective": -1,
+    "explaining": 1,
+    "had": 1,
+    "this": 1,
+    "ok": -2,
+    "doing": 1,
+    "great": -1,
+    "dont": 2,
+    "was": 2,
+    "root": 2,
+    "10": -1,
+    "quare": 1,
+    "24": -1,
+    "old": 1
+  },
+  "qvalues": [
+    {
+      "state": "how are you",
+      "action": "how are you",
+      "score": -7.056,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "what is your name",
+      "action": "what is your name",
+      "score": -3.2,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "are you going to respond differently",
+      "action": "respond differently",
+      "score": -3.2,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "are youok",
+      "action": "are you going to respond differently",
+      "score": -12.0,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "are youok",
+      "action": "are youok",
+      "score": -24.0,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "what is your name",
+      "action": "what is your name makes code",
+      "score": 5.12,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "are you ok",
+      "action": "how are you",
+      "score": -4.800000000000001,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "i am doing great",
+      "action": "i hope you remember an adventure",
+      "score": 6.4,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "i dont remember an adventure  what was it",
+      "action": "what kind words i dont remember",
+      "score": 24.99999999997381,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "i dont remember an adventure  what was it",
+      "action": "i like an adventure what was",
+      "score": 16.0,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "i dont remember an adventure  what was it",
+      "action": "what was it is an adventure",
+      "score": 19.6,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "i dont remember an adventure  what was it",
+      "action": "i dont remember an adventure what",
+      "score": 18.560000000000002,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "i dont remember an adventure  what was it",
+      "action": "i would like an adventure what",
+      "score": 8.4,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "what is the square root of 10",
+      "action": "what are you around the square",
+      "score": 3.2,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "what is your name",
+      "action": "what was it is your name",
+      "score": 14.080000000000002,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "what are you",
+      "action": "what kind words i like to",
+      "score": 6.999999999738057,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "what are you",
+      "action": "what was it is one step",
+      "score": 6.800000000000001,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "what are you",
+      "action": "what would you are welcome here",
+      "score": 6.800000000000001,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "what are you",
+      "action": "are welcome back what to travel",
+      "score": 6.800000000000001,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "what are you",
+      "action": "are feeling well",
+      "score": 0.8,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "are you ok",
+      "action": "are always welcome i dont remember",
+      "score": -3.2,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "your name is chat",
+      "action": "is home to your name",
+      "score": 7.2,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "what is the quare root of 24",
+      "action": "what kind of 24",
+      "score": 1.6,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "how old are you",
+      "action": "how are you",
+      "score": 0.4,
+      "feedback": 0,
+      "reviewed": false
+    },
+    {
+      "state": "time",
+      "action": "time to explore",
+      "score": 10.24,
+      "feedback": 0,
+      "reviewed": false
+    }
+  ]
+}
